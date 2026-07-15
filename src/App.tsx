@@ -2,16 +2,11 @@ import { useState } from "react";
 import { ControllersPanel } from "./components/ControllersPanel/ControllersPanel";
 import { Grid } from "./components/Grid/Grid";
 import { Layout } from "./components/Layout/Layout";
+import { VIDEOS } from "./constants";
 
 
 function App() {
 
-
-  const VIDEOS = ["http://minstroy:A21GbztRX@81.90.211.34:33661/cameras/58/streaming/main.mp4",
-    "http://minstroy:A21GbztRX@81.90.211.34:33661/cameras/24/streaming/main.mp4",
-    "http://minstroy:A21GbztRX@81.90.211.34:33661/cameras/35/streaming/main.mp4",
-    "http://minstroy:A21GbztRX@81.90.211.34:33661/cameras/20/streaming/main.mp4",
-    "http://minstroy:A21GbztRX@81.90.211.34:33661/cameras/43/streaming/main.mp4"]
 
   const [isPlayAll, setIsPlayAll] = useState(false)
 
@@ -20,7 +15,7 @@ function App() {
 
     <Layout>
       <div>
-        <h1>Прораб-Watcher</h1>
+        <h1>Foreman</h1>
         <ControllersPanel onChange={setIsPlayAll} isPlayAll={isPlayAll} />
         <div className="container">
           <Grid videosSrcs={VIDEOS} isPlayAll={isPlayAll}></Grid>

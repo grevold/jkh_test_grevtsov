@@ -9,7 +9,7 @@ interface Props {
 export function Grid({ videosSrcs, isPlayAll }: Props) {
 
     return (
-        <>
-            <div className={s.root}>{videosSrcs.map((videoSrc) => (<div><Player src={videoSrc} isPlay={isPlayAll}></Player></div>))}</div>
-        </>)
+
+        <div className={s.root}>{videosSrcs.map((videoSrc) => (<div><Player src={videoSrc} isPlay={isPlayAll}></Player></div>))}</div>
+    )
 }
