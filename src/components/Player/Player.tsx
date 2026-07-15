@@ -30,7 +30,7 @@ export function Player({ src, isPlay }: Props) {
         return (
             <div>
                 <span className={s.camera_title} style={styles} >Камера №{ConvertUrlToCameraNumber(src)}</span>
-                <span style={styles} >{src}</span><ReactPlayer id={src} src={src} width={620} height={480} controls={false} onReady={() => {
+                <span style={styles} >{src}</span><ReactPlayer className={s.root} id={src} src={src} width={620} height={480} controls={false} onReady={() => {
                     setState(true);
                 }} playing={isPlay} onError={() => setError(true)}></ReactPlayer>
             </div>

@@ -1,4 +1,5 @@
 .button_play {
+    width:150px;
     border: none;
     background: #14b306;
     transform: scale(-1, 1);
@@ -10,6 +11,7 @@
 }
 
 .button_stop {
+    width:150px;
     border: none;
     background: #b30909;
     cursor: pointer;
